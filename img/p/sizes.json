@@ -1,0 +1,878 @@
+{
+ "airwindows-consolidated": {
+  "file": "img/p/airwindows-consolidated.jpg",
+  "width": 600,
+  "height": 604,
+  "bytes": 95298,
+  "thumb": {
+   "file": "img/p/t/airwindows-consolidated.jpg",
+   "width": 420,
+   "height": 423,
+   "bytes": 48408
+  }
+ },
+ "biome": {
+  "file": "img/p/biome.jpg",
+  "width": 900,
+  "height": 635,
+  "bytes": 62492,
+  "thumb": {
+   "file": "img/p/t/biome.jpg",
+   "width": 420,
+   "height": 296,
+   "bytes": 22183
+  }
+ },
+ "blue-cat-s-chorus": {
+  "file": "img/p/blue-cat-s-chorus.jpg",
+  "width": 712,
+  "height": 248,
+  "bytes": 35571,
+  "thumb": {
+   "file": "img/p/t/blue-cat-s-chorus.jpg",
+   "width": 420,
+   "height": 146,
+   "bytes": 14902
+  }
+ },
+ "blue-cat-s-flanger": {
+  "file": "img/p/blue-cat-s-flanger.jpg",
+  "width": 791,
+  "height": 248,
+  "bytes": 39094,
+  "thumb": {
+   "file": "img/p/t/blue-cat-s-flanger.jpg",
+   "width": 420,
+   "height": 132,
+   "bytes": 13561
+  }
+ },
+ "blue-cat-s-free-amp": {
+  "file": "img/p/blue-cat-s-free-amp.jpg",
+  "width": 646,
+  "height": 209,
+  "bytes": 31545,
+  "thumb": {
+   "file": "img/p/t/blue-cat-s-free-amp.jpg",
+   "width": 420,
+   "height": 136,
+   "bytes": 14133
+  }
+ },
+ "blue-cat-s-freqanalyst": {
+  "file": "img/p/blue-cat-s-freqanalyst.jpg",
+  "width": 900,
+  "height": 509,
+  "bytes": 81365,
+  "thumb": {
+   "file": "img/p/t/blue-cat-s-freqanalyst.jpg",
+   "width": 420,
+   "height": 238,
+   "bytes": 22658
+  }
+ },
+ "blue-cat-s-gain": {
+  "file": "img/p/blue-cat-s-gain.png",
+  "width": 468,
+  "height": 318,
+  "bytes": 34800,
+  "thumb": {
+   "file": "img/p/t/blue-cat-s-gain.jpg",
+   "width": 420,
+   "height": 285,
+   "bytes": 14301
+  }
+ },
+ "blue-cat-s-phaser": {
+  "file": "img/p/blue-cat-s-phaser.jpg",
+  "width": 791,
+  "height": 248,
+  "bytes": 38565,
+  "thumb": {
+   "file": "img/p/t/blue-cat-s-phaser.jpg",
+   "width": 420,
+   "height": 132,
+   "bytes": 13172
+  }
+ },
+ "blue-cat-s-triple-eq": {
+  "file": "img/p/blue-cat-s-triple-eq.png",
+  "width": 630,
+  "height": 399,
+  "bytes": 35965,
+  "thumb": {
+   "file": "img/p/t/blue-cat-s-triple-eq.jpg",
+   "width": 420,
+   "height": 266,
+   "bytes": 21804
+  }
+ },
+ "chop": {
+  "file": "img/p/chop.jpg",
+  "width": 900,
+  "height": 810,
+  "bytes": 44542,
+  "thumb": {
+   "file": "img/p/t/chop.jpg",
+   "width": 420,
+   "height": 378,
+   "bytes": 15064
+  }
+ },
+ "chordsmith": {
+  "file": "img/p/chordsmith.jpg",
+  "width": 900,
+  "height": 549,
+  "bytes": 69333,
+  "thumb": {
+   "file": "img/p/t/chordsmith.jpg",
+   "width": 420,
+   "height": 256,
+   "bytes": 20689
+  }
+ },
+ "chow-tape-model": {
+  "file": "img/p/chow-tape-model.jpg",
+  "width": 720,
+  "height": 624,
+  "bytes": 57902,
+  "thumb": {
+   "file": "img/p/t/chow-tape-model.jpg",
+   "width": 420,
+   "height": 364,
+   "bytes": 27128
+  }
+ },
+ "chowcentaur": {
+  "file": "img/p/chowcentaur.png",
+  "width": 500,
+  "height": 274,
+  "bytes": 20784,
+  "thumb": {
+   "file": "img/p/t/chowcentaur.jpg",
+   "width": 420,
+   "height": 230,
+   "bytes": 18122
+  }
+ },
+ "chowmatrix": {
+  "file": "img/p/chowmatrix.png",
+  "width": 800,
+  "height": 604,
+  "bytes": 45397,
+  "thumb": {
+   "file": "img/p/t/chowmatrix.jpg",
+   "width": 420,
+   "height": 317,
+   "bytes": 15075
+  }
+ },
+ "chowphaser": {
+  "file": "img/p/chowphaser.png",
+  "width": 800,
+  "height": 504,
+  "bytes": 40856,
+  "thumb": {
+   "file": "img/p/t/chowphaser.jpg",
+   "width": 420,
+   "height": 265,
+   "bytes": 18003
+  }
+ },
+ "couture": {
+  "file": "img/p/couture.jpg",
+  "width": 626,
+  "height": 491,
+  "bytes": 58279,
+  "thumb": {
+   "file": "img/p/t/couture.jpg",
+   "width": 420,
+   "height": 329,
+   "bytes": 25888
+  }
+ },
+ "delirion": {
+  "file": "img/p/delirion.png",
+  "width": 720,
+  "height": 419,
+  "bytes": 65262,
+  "thumb": {
+   "file": "img/p/t/delirion.jpg",
+   "width": 420,
+   "height": 244,
+   "bytes": 12125
+  }
+ },
+ "dexed": {
+  "file": "img/p/dexed.jpg",
+  "width": 866,
+  "height": 678,
+  "bytes": 122972,
+  "thumb": {
+   "file": "img/p/t/dexed.jpg",
+   "width": 420,
+   "height": 329,
+   "bytes": 38716
+  }
+ },
+ "diopser": {
+  "file": "img/p/diopser.png",
+  "width": 600,
+  "height": 494,
+  "bytes": 22621,
+  "thumb": {
+   "file": "img/p/t/diopser.jpg",
+   "width": 420,
+   "height": 346,
+   "bytes": 11669
+  }
+ },
+ "djmfilter": {
+  "file": "img/p/djmfilter.jpg",
+  "width": 342,
+  "height": 302,
+  "bytes": 11039,
+  "thumb": {
+   "file": "img/p/t/djmfilter.jpg",
+   "width": 342,
+   "height": 302,
+   "bytes": 10330
+  }
+ },
+ "dragonfly-reverb": {
+  "file": "img/p/dragonfly-reverb.jpg",
+  "width": 900,
+  "height": 341,
+  "bytes": 62653,
+  "thumb": {
+   "file": "img/p/t/dragonfly-reverb.jpg",
+   "width": 420,
+   "height": 159,
+   "bytes": 18150
+  }
+ },
+ "fbvc": {
+  "file": "img/p/fbvc.jpg",
+  "width": 800,
+  "height": 364,
+  "bytes": 47335,
+  "thumb": {
+   "file": "img/p/t/fbvc.jpg",
+   "width": 420,
+   "height": 191,
+   "bytes": 14971
+  }
+ },
+ "filt-r": {
+  "file": "img/p/filt-r.png",
+  "width": 640,
+  "height": 654,
+  "bytes": 33439,
+  "thumb": {
+   "file": "img/p/t/filt-r.jpg",
+   "width": 420,
+   "height": 429,
+   "bytes": 21984
+  }
+ },
+ "fogpad": {
+  "file": "img/p/fogpad.jpg",
+  "width": 900,
+  "height": 517,
+  "bytes": 43185,
+  "thumb": {
+   "file": "img/p/t/fogpad.jpg",
+   "width": 420,
+   "height": 241,
+   "bytes": 14957
+  }
+ },
+ "fracture": {
+  "file": "img/p/fracture.png",
+  "width": 720,
+  "height": 324,
+  "bytes": 28748,
+  "thumb": {
+   "file": "img/p/t/fracture.jpg",
+   "width": 420,
+   "height": 189,
+   "bytes": 13098
+  }
+ },
+ "gate-12": {
+  "file": "img/p/gate-12.png",
+  "width": 640,
+  "height": 654,
+  "bytes": 40385,
+  "thumb": {
+   "file": "img/p/t/gate-12.jpg",
+   "width": 420,
+   "height": 429,
+   "bytes": 23262
+  }
+ },
+ "graillon-3": {
+  "file": "img/p/graillon-3.jpg",
+  "width": 807,
+  "height": 642,
+  "bytes": 79595,
+  "thumb": {
+   "file": "img/p/t/graillon-3.jpg",
+   "width": 420,
+   "height": 334,
+   "bytes": 26116
+  }
+ },
+ "gsat": {
+  "file": "img/p/gsat.jpg",
+  "width": 468,
+  "height": 454,
+  "bytes": 37537,
+  "thumb": {
+   "file": "img/p/t/gsat.jpg",
+   "width": 420,
+   "height": 407,
+   "bytes": 30541
+  }
+ },
+ "hysteresis": {
+  "file": "img/p/hysteresis.png",
+  "width": 750,
+  "height": 344,
+  "bytes": 28869,
+  "thumb": {
+   "file": "img/p/t/hysteresis.jpg",
+   "width": 420,
+   "height": 193,
+   "bytes": 12075
+  }
+ },
+ "inner-pitch-2": {
+  "file": "img/p/inner-pitch-2.jpg",
+  "width": 576,
+  "height": 418,
+  "bytes": 52255,
+  "thumb": {
+   "file": "img/p/t/inner-pitch-2.jpg",
+   "width": 420,
+   "height": 305,
+   "bytes": 29625
+  }
+ },
+ "jelly": {
+  "file": "img/p/jelly.jpg",
+  "width": 900,
+  "height": 756,
+  "bytes": 46919,
+  "thumb": {
+   "file": "img/p/t/jelly.jpg",
+   "width": 420,
+   "height": 353,
+   "bytes": 16458
+  }
+ },
+ "krush": {
+  "file": "img/p/krush.png",
+  "width": 749,
+  "height": 320,
+  "bytes": 36386,
+  "thumb": {
+   "file": "img/p/t/krush.jpg",
+   "width": 420,
+   "height": 179,
+   "bytes": 10951
+  }
+ },
+ "lens": {
+  "file": "img/p/lens.jpg",
+  "width": 800,
+  "height": 554,
+  "bytes": 35777,
+  "thumb": {
+   "file": "img/p/t/lens.jpg",
+   "width": 420,
+   "height": 291,
+   "bytes": 13309
+  }
+ },
+ "loudmax": {
+  "file": "img/p/loudmax.png",
+  "width": 340,
+  "height": 219,
+  "bytes": 37271,
+  "thumb": {
+   "file": "img/p/t/loudmax.jpg",
+   "width": 340,
+   "height": 219,
+   "bytes": 14024
+  }
+ },
+ "maim": {
+  "file": "img/p/maim.png",
+  "width": 800,
+  "height": 504,
+  "bytes": 66183,
+  "thumb": {
+   "file": "img/p/t/maim.jpg",
+   "width": 420,
+   "height": 265,
+   "bytes": 24225
+  }
+ },
+ "neural-amp-modeler": {
+  "file": "img/p/neural-amp-modeler.jpg",
+  "width": 600,
+  "height": 404,
+  "bytes": 29822,
+  "thumb": {
+   "file": "img/p/t/neural-amp-modeler.jpg",
+   "width": 420,
+   "height": 283,
+   "bytes": 17107
+  }
+ },
+ "oldskoolverb": {
+  "file": "img/p/oldskoolverb.jpg",
+  "width": 858,
+  "height": 172,
+  "bytes": 40752,
+  "thumb": {
+   "file": "img/p/t/oldskoolverb.jpg",
+   "width": 420,
+   "height": 84,
+   "bytes": 12380
+  }
+ },
+ "orbit": {
+  "file": "img/p/orbit.jpg",
+  "width": 900,
+  "height": 633,
+  "bytes": 38715,
+  "thumb": {
+   "file": "img/p/t/orbit.jpg",
+   "width": 420,
+   "height": 295,
+   "bytes": 13832
+  }
+ },
+ "ott": {
+  "file": "img/p/ott.jpg",
+  "width": 310,
+  "height": 444,
+  "bytes": 21280,
+  "thumb": {
+   "file": "img/p/t/ott.jpg",
+   "width": 310,
+   "height": 444,
+   "bytes": 20341
+  }
+ },
+ "panagement-2": {
+  "file": "img/p/panagement-2.jpg",
+  "width": 824,
+  "height": 588,
+  "bytes": 76859,
+  "thumb": {
+   "file": "img/p/t/panagement-2.jpg",
+   "width": 420,
+   "height": 300,
+   "bytes": 24900
+  }
+ },
+ "paulxstretch": {
+  "file": "img/p/paulxstretch.jpg",
+  "width": 810,
+  "height": 749,
+  "bytes": 70628,
+  "thumb": {
+   "file": "img/p/t/paulxstretch.jpg",
+   "width": 420,
+   "height": 388,
+   "bytes": 26143
+  }
+ },
+ "proteus": {
+  "file": "img/p/proteus.jpg",
+  "width": 500,
+  "height": 654,
+  "bytes": 48938,
+  "thumb": {
+   "file": "img/p/t/proteus.jpg",
+   "width": 420,
+   "height": 549,
+   "bytes": 35437
+  }
+ },
+ "reev-r": {
+  "file": "img/p/reev-r.png",
+  "width": 690,
+  "height": 654,
+  "bytes": 47781,
+  "thumb": {
+   "file": "img/p/t/reev-r.jpg",
+   "width": 420,
+   "height": 398,
+   "bytes": 24068
+  }
+ },
+ "regrader": {
+  "file": "img/p/regrader.jpg",
+  "width": 900,
+  "height": 487,
+  "bytes": 97673,
+  "thumb": {
+   "file": "img/p/t/regrader.jpg",
+   "width": 420,
+   "height": 227,
+   "bytes": 22517
+  }
+ },
+ "ripplerx": {
+  "file": "img/p/ripplerx.png",
+  "width": 650,
+  "height": 489,
+  "bytes": 63738,
+  "thumb": {
+   "file": "img/p/t/ripplerx.jpg",
+   "width": 420,
+   "height": 316,
+   "bytes": 25955
+  }
+ },
+ "scrap": {
+  "file": "img/p/scrap.jpg",
+  "width": 900,
+  "height": 810,
+  "bytes": 43161,
+  "thumb": {
+   "file": "img/p/t/scrap.jpg",
+   "width": 420,
+   "height": 378,
+   "bytes": 14713
+  }
+ },
+ "smear": {
+  "file": "img/p/smear.jpg",
+  "width": 900,
+  "height": 810,
+  "bytes": 44767,
+  "thumb": {
+   "file": "img/p/t/smear.jpg",
+   "width": 420,
+   "height": 378,
+   "bytes": 15220
+  }
+ },
+ "span": {
+  "file": "img/p/span.jpg",
+  "width": 842,
+  "height": 550,
+  "bytes": 64553,
+  "thumb": {
+   "file": "img/p/t/span.jpg",
+   "width": 420,
+   "height": 274,
+   "bytes": 19249
+  }
+ },
+ "spectral-compressor": {
+  "file": "img/p/spectral-compressor.jpg",
+  "width": 900,
+  "height": 353,
+  "bytes": 31289,
+  "thumb": {
+   "file": "img/p/t/spectral-compressor.jpg",
+   "width": 420,
+   "height": 165,
+   "bytes": 9119
+  }
+ },
+ "stereo-touch": {
+  "file": "img/p/stereo-touch.jpg",
+  "width": 538,
+  "height": 172,
+  "bytes": 23240,
+  "thumb": {
+   "file": "img/p/t/stereo-touch.jpg",
+   "width": 420,
+   "height": 134,
+   "bytes": 14669
+  }
+ },
+ "stutter": {
+  "file": "img/p/stutter.jpg",
+  "width": 900,
+  "height": 961,
+  "bytes": 67073,
+  "thumb": {
+   "file": "img/p/t/stutter.jpg",
+   "width": 420,
+   "height": 448,
+   "bytes": 22740
+  }
+ },
+ "surge-xt": {
+  "file": "img/p/surge-xt.jpg",
+  "width": 900,
+  "height": 564,
+  "bytes": 129998,
+  "thumb": {
+   "file": "img/p/t/surge-xt.jpg",
+   "width": 420,
+   "height": 263,
+   "bytes": 35047
+  }
+ },
+ "tal-bitcrusher": {
+  "file": "img/p/tal-bitcrusher.png",
+  "width": 680,
+  "height": 310,
+  "bytes": 61512,
+  "thumb": {
+   "file": "img/p/t/tal-bitcrusher.jpg",
+   "width": 420,
+   "height": 191,
+   "bytes": 11964
+  }
+ },
+ "tal-chorus-lx": {
+  "file": "img/p/tal-chorus-lx.png",
+  "width": 400,
+  "height": 244,
+  "bytes": 25010,
+  "thumb": {
+   "file": "img/p/t/tal-chorus-lx.jpg",
+   "width": 400,
+   "height": 244,
+   "bytes": 15434
+  }
+ },
+ "tal-filter-2": {
+  "file": "img/p/tal-filter-2.png",
+  "width": 822,
+  "height": 354,
+  "bytes": 24047,
+  "thumb": {
+   "file": "img/p/t/tal-filter-2.jpg",
+   "width": 420,
+   "height": 181,
+   "bytes": 12177
+  }
+ },
+ "tal-reverb-4": {
+  "file": "img/p/tal-reverb-4.jpg",
+  "width": 642,
+  "height": 638,
+  "bytes": 50183,
+  "thumb": {
+   "file": "img/p/t/tal-reverb-4.jpg",
+   "width": 420,
+   "height": 417,
+   "bytes": 27447
+  }
+ },
+ "tal-vocoder-2": {
+  "file": "img/p/tal-vocoder-2.png",
+  "width": 900,
+  "height": 464,
+  "bytes": 68706,
+  "thumb": {
+   "file": "img/p/t/tal-vocoder-2.jpg",
+   "width": 420,
+   "height": 217,
+   "bytes": 18974
+  }
+ },
+ "tdr-kotelnikov": {
+  "file": "img/p/tdr-kotelnikov.jpg",
+  "width": 734,
+  "height": 312,
+  "bytes": 46889,
+  "thumb": {
+   "file": "img/p/t/tdr-kotelnikov.jpg",
+   "width": 420,
+   "height": 179,
+   "bytes": 18890
+  }
+ },
+ "tdr-molotok": {
+  "file": "img/p/tdr-molotok.jpg",
+  "width": 669,
+  "height": 399,
+  "bytes": 37057,
+  "thumb": {
+   "file": "img/p/t/tdr-molotok.jpg",
+   "width": 420,
+   "height": 250,
+   "bytes": 17402
+  }
+ },
+ "tdr-nova": {
+  "file": "img/p/tdr-nova.jpg",
+  "width": 830,
+  "height": 602,
+  "bytes": 62114,
+  "thumb": {
+   "file": "img/p/t/tdr-nova.jpg",
+   "width": 420,
+   "height": 305,
+   "bytes": 20543
+  }
+ },
+ "tdr-prism": {
+  "file": "img/p/tdr-prism.png",
+  "width": 688,
+  "height": 549,
+  "bytes": 34444,
+  "thumb": {
+   "file": "img/p/t/tdr-prism.jpg",
+   "width": 420,
+   "height": 335,
+   "bytes": 14488
+  }
+ },
+ "tdr-vos-slickeq": {
+  "file": "img/p/tdr-vos-slickeq.jpg",
+  "width": 748,
+  "height": 232,
+  "bytes": 34847,
+  "thumb": {
+   "file": "img/p/t/tdr-vos-slickeq.jpg",
+   "width": 420,
+   "height": 130,
+   "bytes": 13845
+  }
+ },
+ "time-12": {
+  "file": "img/p/time-12.png",
+  "width": 640,
+  "height": 644,
+  "bytes": 35727,
+  "thumb": {
+   "file": "img/p/t/time-12.jpg",
+   "width": 420,
+   "height": 423,
+   "bytes": 19765
+  }
+ },
+ "transformant": {
+  "file": "img/p/transformant.png",
+  "width": 400,
+  "height": 803,
+  "bytes": 20826,
+  "thumb": {
+   "file": "img/p/t/transformant.jpg",
+   "width": 400,
+   "height": 803,
+   "bytes": 32751
+  }
+ },
+ "tube-amp": {
+  "file": "img/p/tube-amp.jpg",
+  "width": 626,
+  "height": 198,
+  "bytes": 28388,
+  "thumb": {
+   "file": "img/p/t/tube-amp.jpg",
+   "width": 420,
+   "height": 133,
+   "bytes": 14231
+  }
+ },
+ "twitch": {
+  "file": "img/p/twitch.jpg",
+  "width": 900,
+  "height": 1142,
+  "bytes": 77275,
+  "thumb": {
+   "file": "img/p/t/twitch.jpg",
+   "width": 420,
+   "height": 533,
+   "bytes": 25497
+  }
+ },
+ "valhalla-space-modulator": {
+  "file": "img/p/valhalla-space-modulator.png",
+  "width": 470,
+  "height": 264,
+  "bytes": 35506,
+  "thumb": {
+   "file": "img/p/t/valhalla-space-modulator.jpg",
+   "width": 420,
+   "height": 236,
+   "bytes": 19837
+  }
+ },
+ "valhalla-supermassive": {
+  "file": "img/p/valhalla-supermassive.jpg",
+  "width": 820,
+  "height": 439,
+  "bytes": 50423,
+  "thumb": {
+   "file": "img/p/t/valhalla-supermassive.jpg",
+   "width": 420,
+   "height": 225,
+   "bytes": 20288
+  }
+ },
+ "valhallafreqecho": {
+  "file": "img/p/valhallafreqecho.png",
+  "width": 530,
+  "height": 264,
+  "bytes": 33286,
+  "thumb": {
+   "file": "img/p/t/valhallafreqecho.jpg",
+   "width": 420,
+   "height": 209,
+   "bytes": 15511
+  }
+ },
+ "warble": {
+  "file": "img/p/warble.jpg",
+  "width": 900,
+  "height": 614,
+  "bytes": 53436,
+  "thumb": {
+   "file": "img/p/t/warble.jpg",
+   "width": 420,
+   "height": 287,
+   "bytes": 17825
+  }
+ },
+ "wolf-shaper": {
+  "file": "img/p/wolf-shaper.png",
+  "width": 611,
+  "height": 666,
+  "bytes": 37724,
+  "thumb": {
+   "file": "img/p/t/wolf-shaper.jpg",
+   "width": 420,
+   "height": 458,
+   "bytes": 23153
+  }
+ },
+ "zl-compressor": {
+  "file": "img/p/zl-compressor.png",
+  "width": 600,
+  "height": 375,
+  "bytes": 51311,
+  "thumb": {
+   "file": "img/p/t/zl-compressor.jpg",
+   "width": 420,
+   "height": 262,
+   "bytes": 12378
+  }
+ },
+ "zl-equalizer-2": {
+  "file": "img/p/zl-equalizer-2.png",
+  "width": 600,
+  "height": 375,
+  "bytes": 23970,
+  "thumb": {
+   "file": "img/p/t/zl-equalizer-2.jpg",
+   "width": 420,
+   "height": 262,
+   "bytes": 8451
+  }
+ }
+}
