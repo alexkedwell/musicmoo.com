@@ -22,7 +22,7 @@
     </a>
     <button class="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"></button>
     <nav class="nav" id="main-nav" aria-label="Main navigation">
-      <a href="reviews/index.html">Reviews</a><a href="best-free-plugins-2027.html">Best Free</a><a href="about.html">About</a>
+      <a href="reviews/index.html">Reviews</a><a href="best-free-plugins-2027.html">Best Free</a><a href="lists/index.html">Lists</a><a href="about.html">About</a>
     </nav>
   </div>
 </header>
@@ -34,7 +34,7 @@
     <div class="article">
       <div class="prose">
         <h2>Who runs this site</h2>
-        <p>Music Moo is run by Sebastian Macan, who also makes plugins. Eight of the 23 plugins reviewed here are his. They carry an &quot;Our plugin&quot; tag wherever they appear: on the ranked list, on the reviews page and on their own review.</p>
+        <p>Music Moo is run by Sebastian Macan, who also makes plugins. Ten of the 25 plugins reviewed here are his. They carry an &quot;Our plugin&quot; tag wherever they appear: on the ranked list, on every list page, on the reviews page and on their own review.</p>
 
         <h2>How we test</h2>
         <p>Tests were run on December 14, 2026 on one Mac (Apple M4, model Mac16,10, 10 cores, 16 GB of memory, macOS 26.4.1). Each plugin's macOS VST3 build was loaded without its interface, in a fresh process, and fed audio at 48 kHz.</p>
@@ -49,21 +49,58 @@
         <p>Synths are played instead: a three-note chord on the default patch, held for 3 seconds, in a 6-second render.</p>
         <p>We measure level change (RMS, in dB), output peak (dBFS, 0 is digital full scale), spectral centroid (the balance point of the frequency content, in Hz), stereo width (side energy against mid energy, in dB), tail length, processing speed, the latency the plugin reports, and whether two identical runs give identical output. A plugin that takes longer than 120 seconds counts as timed out.</p>
 
-        <h2>The bench score</h2>
-        <p>Every plugin gets a bench score out of 10. A technical score from our bench tests. It does not judge sound. One function computes it from the measurements, the same way for every plugin, ours included. No score is adjusted by hand.</p>
+        <h2>The Moo Score</h2>
+        <p>Every plugin we bench-test gets a Moo Score out of 10, shown with a row of ten cowbells. A technical score from our bench tests. It does not judge sound. One function computes it from the measurements, the same way for every plugin, ours included. No score is adjusted by hand.</p>
         <ul>
-          <li><b>Stability, 4 points:</b> loaded (2), no NaN/inf samples on any signal (1), no crash or timeout (1).</li>
-          <li><b>Speed, 2 points:</b> 200 times real time or faster = 2; 50 to 199 = 1.5; under 50 = 1.</li>
-          <li><b>Safe levels at default, 2 points:</b> 2 if no test signal's output peak is above 0.0 dBFS at default settings; 1 if any is above 0.0 but none above +3.0; 0 if any is above +3.0. For synths we use the held-chord peak.</li>
-          <li><b>Controls respond, 2 points:</b> 2 if every swept control produced a measurable change (RMS change differing by at least 0.5 dB, or centroid by 50 Hz, or width by 0.5 dB, between any two of its min/mid/max points); 1 if some did; 0 if none. Plugins with no sweepable controls get this part marked &quot;not applicable&quot;, and their score is scaled from the remaining 8 points to 10 and shown with the note &quot;scored on 8 points, scaled&quot;.</li>
+          <li><b>Stays on its hooves (stability), 4 points:</b> loaded (2), no NaN/inf samples on any signal (1), no crash or timeout (1).</li>
+          <li><b>Light on its feet (speed), 2 points:</b> 200 times real time or faster = 2; 50 to 199 = 1.5; under 50 = 1.</li>
+          <li><b>Won't blow the barn doors off (safe output level at default settings), 2 points:</b> 2 if no test signal's output peak is above 0.0 dBFS at default settings; 1 if any is above 0.0 but none above +3.0; 0 if any is above +3.0. For synths we use the held-chord peak. An instrument that put out silence has no peak to check and gets 0.</li>
+          <li><b>Knobs that do something (controls respond), 2 points:</b> 2 if every swept control produced a measurable change (RMS change differing by at least 0.5 dB, or centroid by 50 Hz, or width by 0.5 dB, between any two of its min/mid/max points); 1 if some did; 0 if none. Plugins with no sweepable controls get this part marked &quot;not applicable&quot;, and their score is scaled from the remaining 8 points to 10 and shown with the note &quot;scored on 8 points, scaled&quot;.</li>
         </ul>
-        <p>A product that ships as several plugins is scored once, on all of them together: every one must load, the slowest sets the speed part, the highest peak sets the level part, and every swept control counts. Scores are shown to one decimal place.</p>
+        <p>A product that ships as several plugins is scored once, on all of them together: every one must load, the slowest sets the speed part, the highest peak sets the level part, and every swept control counts. Scores are shown to one decimal place. A cowbell is filled when the score reaches its number, and half filled when the score is within half a point of it.</p>
         <p>A plugin whose controls sit idle at default, or whose controls change something these three figures do not capture, loses points on the last part. That is a limit of the test, and we print it here instead of correcting for it.</p>
 
+        <h2>Moo Meters</h2>
+        <p>Moo Meters run from 0 to 5 and sit beside the measured fact they come from. One function works them out from the same bench numbers, by the fixed steps below, for every plugin. A meter shows how much a plugin does. A high number is not better and a low number is not worse: an equaliser that leaves the signal alone until you move a band gets 0 for Mayhem, as it should. A meter whose measurement is missing is left out.</p>
+        <ul>
+          <li><b>Mayhem</b> (effects): the largest change the plugin made at default settings to our drum loop, chord or pink noise. Level change: 5 from 10 dB, 4 from 6 dB, 3 from 3 dB, 2 from 1 dB, 1 from 0.1 dB, 0 below that. Spectral centroid change: 5 from 6,000 Hz, 4 from 3,000 Hz, 3 from 1,000 Hz, 2 from 250 Hz, 1 from 50 Hz, 0 below that. The higher of the two results is shown.</li>
+          <li><b>Tail</b>: for effects, the seconds until the output falls below &minus;60 dBFS after our test burst stops; for instruments, the same after the notes are let go. 5 from 6 s, 4 from 3 s, 3 from 1 s, 2 from 0.25 s, 1 from 0.05 s, 0 below that. A tail still above &minus;60 dBFS when our 6 seconds of silence run out also gets 5; a tail we could time is always shorter than 6 seconds, so that is the only way to reach 5.</li>
+          <li><b>Spread</b> (effects): the largest change in stereo width at default settings on the drum loop, chord or pink noise, up or down. 5 from 15 dB, 4 from 10 dB, 3 from 5 dB, 2 from 2 dB, 1 from 0.5 dB, 0 below that. Left out when the output is the same in left and right, because width cannot be worked out then.</li>
+          <li><b>Knob range</b> (effects): the biggest difference any one swept control made between its minimum and its maximum on the chord. Level or stereo width: 5 from 24 dB, 4 from 12 dB, 3 from 6 dB, 2 from 3 dB, 1 from 0.5 dB, 0 below that. Spectral centroid: 5 from 5,000 Hz, 4 from 2,500 Hz, 3 from 1,000 Hz, 2 from 250 Hz, 1 from 50 Hz, 0 below that. We sweep at most four controls, so this is the range of the controls we tried.</li>
+          <li><b>Lung power</b> (instruments): the level of a held chord on the default patch. 5 from −9 dBFS RMS, 4 from −14 dBFS RMS, 3 from −20 dBFS RMS, 2 from −30 dBFS RMS, 1 below that. Left out when the instrument put out silence.</li>
+          <li><b>Featherweight</b>: processing speed. 5 from 3,000 times real time, 4 from 1,000 times real time, 3 from 200 times real time, 2 from 50 times real time, 1 below that.</li>
+        </ul>
+        <p>For a product that ships as several plugins, Mayhem, Spread and Knob range use the largest figure among them, Tail the longest and Featherweight the slowest, and the fact beside the meter names the plugin it came from.</p>
+
+        <h2>The Moo verdict</h2>
+        <p>Each review opens with one line, the Moo verdict. It is picked by rule from the plugin's own numbers: the first rule in this list that fits. &quot;The herd&quot; means every plugin we have bench-tested. When two meters tie for highest, the order is Tail, Spread, Mayhem, Knob range.</p>
+        <ul>
+          <li>Did not load: &ldquo;Would not leave the barn: it did not load in our bench host.&rdquo;</li>
+          <li>Instrument gave silence: &ldquo;Not a peep: digital silence when we sent it MIDI notes in a fresh instance.&rdquo;</li>
+          <li>A default-settings peak above 0 dBFS: &ldquo;Kicks the barn door: peaked at ... at default settings, over digital full scale.&rdquo;</li>
+          <li>Tail not reached in the 6 s of silence: &ldquo;Still mooing when our 6 s of silence ran out.&rdquo;</li>
+          <li>The one longest timed tail of all tested plugins: &ldquo;Longest tail we could put a number on in the whole herd: ... s.&rdquo;</li>
+          <li>The one fastest of all tested plugins: &ldquo;Fastest hooves in the herd: ... times faster than real time.&rdquo;</li>
+          <li>Bit-identical at default settings and has swept controls: &ldquo;Does nothing until you touch a knob. Polite.&rdquo;</li>
+          <li>Highest meter is Tail: &ldquo;Leaves a trail: ... s before the output dropped below −60 dBFS.&rdquo;</li>
+          <li>Highest meter is Spread: &ldquo;Wanders across the field: it ....&rdquo;</li>
+          <li>Highest meter is Mayhem: &ldquo;Gets stuck in before you touch a thing: it ....&rdquo;</li>
+          <li>Highest meter is Knob range: &ldquo;Knobs with reach: ....&rdquo;</li>
+          <li>Anything else: &ldquo;On the clock: ... times faster than real time on our test Mac.&rdquo;</li>
+        </ul>
+
         <h2>How the ranking works</h2>
-        <p>The ranked list is our picks. Our own plugins are placed first in their sections. Within each group, plugins are ordered by bench score.</p>
-        <p>We chose which plugins are on the list, which section each is in, and the order of the sections. Inside a section, plugins with the same bench score are listed by name. The numbers run from 1 at the top of the page to the last entry at the bottom, so a rank is a place on our list. It is not a measurement.</p>
+        <p>The ranked list, <a href="best-free-plugins-2027.html">The best free plugins of 2027</a>, is our picks. Our own plugins are placed first in their sections. Within each group, plugins are ordered by Moo Score.</p>
+        <p>We chose which plugins are on the list, which section each is in, and the order of the sections. Inside a section, plugins with the same Moo Score are listed by name. The numbers run from 1 at the top of the page to the last entry at the bottom, so a rank is a place on our list. It is not a measurement.</p>
         <p>The &quot;measured&quot; line on each entry is picked by a fixed rule: a peak above full scale first, then bit-for-bit pass-through, then tail length for reverbs, then the largest change at default settings.</p>
+
+        <h2>How the list pages are ordered</h2>
+        <p>Lists are our picks. Our own plugins are placed first. Plugins we have not bench-tested are marked as such.</p>
+        <p>We chose which plugins go on each list and in what order. The order on a list page is not set by the Moo Score, and a place on a list is not a measurement. The sentence under each name says why the plugin is on that list, and it is built from the maker's own page. A plugin marked &quot;Not on our bench yet&quot; has no Moo Score, no Moo Meters and no review here; everything we say about it comes from its maker's page.</p>
+
+        <h2>Pictures, videos and prices</h2>
+        <p>Pictures of our own plugins come from sebastianmacan.com. Pictures of other makers' plugins are the plugin's own window, opened on our test Mac and captured from the screen. A plugin we have no picture of is shown without one. Video links go to the maker's own video where we found one on the maker's page; for our plugins they go to our demo videos. We link to videos and do not embed them.</p>
+        <p>Prices were read on the makers' pages on December 14, 2026 and can change. Where a maker's page showed a sale price, we say so. Where the page gave no clear price, we say &quot;See maker's page for price&quot;.</p>
 
         <h2>What the tests do not cover</h2>
         <ul>
@@ -72,7 +109,7 @@
           <li>One format, one computer. We tested the macOS VST3 build on one Mac. No AU, no Windows, no other host.</li>
           <li>Synths were played on their default patch only, with one chord.</li>
           <li>Most controls were not tested. Effects were measured at their default settings, plus a sweep of at most four controls picked automatically.</li>
-          <li>The interface was never opened. Nothing about how a plugin looks or handles was tested.</li>
+          <li>The tests ran with the interface closed. Nothing about how a plugin looks or handles was tested.</li>
           <li>Speed is offline processing on one machine in one process. It is not a CPU meter reading from a music program.</li>
           <li>Tail times stop at 6 seconds, the length of the silence in the test file. Longer tails are reported as not reached.</li>
           <li>Level, centroid and width changes were measured on our test signals. Other material will give other numbers.</li>
@@ -90,6 +127,7 @@
       <div class="artacts">
         <a class="btn" href="best-free-plugins-2027.html">Our picks, ranked &rarr;</a>
         <a class="btn ghost" href="reviews/index.html">All reviews</a>
+        <a class="btn ghost" href="lists/index.html">Lists</a>
       </div>
     </div>
   </div>
@@ -118,7 +156,7 @@
         <span>Music Moo</span>
       </a>
       <nav class="nav" id="footer-nav" aria-label="Footer navigation">
-        <a href="reviews/index.html">Reviews</a><a href="best-free-plugins-2027.html">Best Free</a><a href="about.html">About</a><a href="how-we-rank.html">How we test and rank</a>
+        <a href="reviews/index.html">Reviews</a><a href="best-free-plugins-2027.html">Best Free</a><a href="lists/index.html">Lists</a><a href="about.html">About</a><a href="how-we-rank.html">How we test and rank</a>
       </nav>
     </div>
     <p class="own">Music Moo is run by Sebastian Macan, who also makes plugins. Reviews of our own plugins are marked.</p>
