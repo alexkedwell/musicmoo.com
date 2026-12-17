@@ -103,6 +103,13 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid curre
 .foot .mark{font-size:28px}
 .foot .mark svg{width:32px;height:32px}
 .own{font-size:14px;margin-top:24px;max-width:62em}
+.info{margin-top:24px;font-size:14px;max-width:62em}
+.info summary{display:inline-block;cursor:pointer;list-style:none;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px;padding:8px 16px;border:1px solid var(--ink);border-radius:999px}
+.info summary::-webkit-details-marker{display:none}
+.info summary::after{content:" +"}
+.info[open] summary::after{content:" \2212"}
+.info p{margin-top:14px}
+.info a{text-decoration:underline}
 .copy{font-size:12px;letter-spacing:.025em;margin-top:10px}
 
 @media(min-width:1100px){
