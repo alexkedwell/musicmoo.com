@@ -275,6 +275,18 @@
    "bytes": 21984
   }
  },
+ "fireplace": {
+  "file": "img/p/fireplace.jpg",
+  "width": 900,
+  "height": 704,
+  "bytes": 48182,
+  "thumb": {
+   "file": "img/p/t/fireplace.jpg",
+   "width": 420,
+   "height": 329,
+   "bytes": 17210
+  }
+ },
  "fogpad": {
   "file": "img/p/fogpad.jpg",
   "width": 900,
@@ -311,6 +323,18 @@
    "bytes": 23262
   }
  },
+ "ghost": {
+  "file": "img/p/ghost.jpg",
+  "width": 900,
+  "height": 600,
+  "bytes": 54378,
+  "thumb": {
+   "file": "img/p/t/ghost.jpg",
+   "width": 420,
+   "height": 280,
+   "bytes": 17664
+  }
+ },
  "graillon-3": {
   "file": "img/p/graillon-3.jpg",
   "width": 807,
@@ -333,6 +357,18 @@
    "width": 420,
    "height": 407,
    "bytes": 30541
+  }
+ },
+ "honey": {
+  "file": "img/p/honey.jpg",
+  "width": 900,
+  "height": 580,
+  "bytes": 48221,
+  "thumb": {
+   "file": "img/p/t/honey.jpg",
+   "width": 420,
+   "height": 271,
+   "bytes": 15879
   }
  },
  "hysteresis": {
@@ -489,6 +525,18 @@
    "width": 420,
    "height": 388,
    "bytes": 26143
+  }
+ },
+ "pocket": {
+  "file": "img/p/pocket.jpg",
+  "width": 900,
+  "height": 497,
+  "bytes": 56613,
+  "thumb": {
+   "file": "img/p/t/pocket.jpg",
+   "width": 420,
+   "height": 232,
+   "bytes": 19578
   }
  },
  "proteus": {
