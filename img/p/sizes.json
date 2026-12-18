@@ -467,6 +467,18 @@
    "bytes": 17107
   }
  },
+ "odin-2": {
+  "file": "img/p/odin-2.jpg",
+  "width": 900,
+  "height": 696,
+  "bytes": 79350,
+  "thumb": {
+   "file": "img/p/t/odin-2.jpg",
+   "width": 420,
+   "height": 325,
+   "bytes": 22542
+  }
+ },
  "oldskoolverb": {
   "file": "img/p/oldskoolverb.jpg",
   "width": 858,
