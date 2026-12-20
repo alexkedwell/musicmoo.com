@@ -407,6 +407,18 @@
    "bytes": 16458
   }
  },
+ "kilohearts-delay": {
+  "file": "img/p/kilohearts-delay.png",
+  "width": 236,
+  "height": 379,
+  "bytes": 16053,
+  "thumb": {
+   "file": "img/p/t/kilohearts-delay.jpg",
+   "width": 236,
+   "height": 379,
+   "bytes": 10400
+  }
+ },
  "krush": {
   "file": "img/p/krush.png",
   "width": 749,
