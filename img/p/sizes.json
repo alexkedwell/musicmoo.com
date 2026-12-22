@@ -107,6 +107,18 @@
    "bytes": 21804
   }
  },
+ "byod": {
+  "file": "img/p/byod.png",
+  "width": 900,
+  "height": 544,
+  "bytes": 51185,
+  "thumb": {
+   "file": "img/p/t/byod.jpg",
+   "width": 420,
+   "height": 254,
+   "bytes": 9802
+  }
+ },
  "chop": {
   "file": "img/p/chop.jpg",
   "width": 900,
@@ -359,6 +371,18 @@
    "bytes": 30541
   }
  },
+ "homecorrupter": {
+  "file": "img/p/homecorrupter.jpg",
+  "width": 900,
+  "height": 677,
+  "bytes": 82050,
+  "thumb": {
+   "file": "img/p/t/homecorrupter.jpg",
+   "width": 420,
+   "height": 316,
+   "bytes": 19861
+  }
+ },
  "honey": {
   "file": "img/p/honey.jpg",
   "width": 900,
@@ -503,6 +527,18 @@
    "bytes": 17107
   }
  },
+ "ob-xd": {
+  "file": "img/p/ob-xd.jpg",
+  "width": 900,
+  "height": 383,
+  "bytes": 78927,
+  "thumb": {
+   "file": "img/p/t/ob-xd.jpg",
+   "width": 420,
+   "height": 179,
+   "bytes": 21142
+  }
+ },
  "oldskoolverb": {
   "file": "img/p/oldskoolverb.jpg",
   "width": 858,
@@ -575,6 +611,18 @@
    "bytes": 19578
   }
  },
+ "podolski": {
+  "file": "img/p/podolski.jpg",
+  "width": 900,
+  "height": 436,
+  "bytes": 75820,
+  "thumb": {
+   "file": "img/p/t/podolski.jpg",
+   "width": 420,
+   "height": 203,
+   "bytes": 20632
+  }
+ },
  "proteus": {
   "file": "img/p/proteus.jpg",
   "width": 500,
@@ -621,6 +669,18 @@
    "width": 420,
    "height": 316,
    "bytes": 25955
+  }
+ },
+ "room-reverb": {
+  "file": "img/p/room-reverb.jpg",
+  "width": 900,
+  "height": 679,
+  "bytes": 57513,
+  "thumb": {
+   "file": "img/p/t/room-reverb.jpg",
+   "width": 420,
+   "height": 317,
+   "bytes": 20575
   }
  },
  "scrap": {
@@ -741,6 +801,18 @@
    "width": 420,
    "height": 181,
    "bytes": 12177
+  }
+ },
+ "tal-noisemaker": {
+  "file": "img/p/tal-noisemaker.jpg",
+  "width": 900,
+  "height": 495,
+  "bytes": 75829,
+  "thumb": {
+   "file": "img/p/t/tal-noisemaker.jpg",
+   "width": 420,
+   "height": 231,
+   "bytes": 23488
   }
  },
  "tal-reverb-4": {
@@ -875,6 +947,30 @@
    "bytes": 25497
   }
  },
+ "tyrelln6": {
+  "file": "img/p/tyrelln6.jpg",
+  "width": 900,
+  "height": 453,
+  "bytes": 107457,
+  "thumb": {
+   "file": "img/p/t/tyrelln6.jpg",
+   "width": 420,
+   "height": 211,
+   "bytes": 27374
+  }
+ },
+ "valentine": {
+  "file": "img/p/valentine.jpg",
+  "width": 900,
+  "height": 509,
+  "bytes": 49193,
+  "thumb": {
+   "file": "img/p/t/valentine.jpg",
+   "width": 420,
+   "height": 238,
+   "bytes": 16681
+  }
+ },
  "valhalla-space-modulator": {
   "file": "img/p/valhalla-space-modulator.png",
   "width": 470,
@@ -909,6 +1005,18 @@
    "width": 420,
    "height": 209,
    "bytes": 15511
+  }
+ },
+ "vaporizer2": {
+  "file": "img/p/vaporizer2.jpg",
+  "width": 900,
+  "height": 522,
+  "bytes": 96243,
+  "thumb": {
+   "file": "img/p/t/vaporizer2.jpg",
+   "width": 420,
+   "height": 244,
+   "bytes": 25790
   }
  },
  "warble": {
