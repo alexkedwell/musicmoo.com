@@ -407,6 +407,18 @@
    "bytes": 16458
   }
  },
+ "kilohearts-chorus": {
+  "file": "img/p/kilohearts-chorus.png",
+  "width": 236,
+  "height": 268,
+  "bytes": 12521,
+  "thumb": {
+   "file": "img/p/t/kilohearts-chorus.jpg",
+   "width": 236,
+   "height": 268,
+   "bytes": 8859
+  }
+ },
  "kilohearts-delay": {
   "file": "img/p/kilohearts-delay.png",
   "width": 236,
@@ -417,6 +429,18 @@
    "width": 236,
    "height": 379,
    "bytes": 10400
+  }
+ },
+ "krunch": {
+  "file": "img/p/krunch.png",
+  "width": 320,
+  "height": 204,
+  "bytes": 25039,
+  "thumb": {
+   "file": "img/p/t/krunch.jpg",
+   "width": 320,
+   "height": 204,
+   "bytes": 8726
   }
  },
  "krush": {
@@ -909,6 +933,18 @@
    "width": 420,
    "height": 458,
    "bytes": 23153
+  }
+ },
+ "youlean-loudness-meter-2": {
+  "file": "img/p/youlean-loudness-meter-2.jpg",
+  "width": 900,
+  "height": 543,
+  "bytes": 54592,
+  "thumb": {
+   "file": "img/p/t/youlean-loudness-meter-2.jpg",
+   "width": 420,
+   "height": 253,
+   "bytes": 17479
   }
  },
  "zl-compressor": {
