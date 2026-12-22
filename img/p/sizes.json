@@ -455,6 +455,18 @@
    "bytes": 10400
   }
  },
+ "kilohearts-reverb": {
+  "file": "img/p/kilohearts-reverb.png",
+  "width": 236,
+  "height": 268,
+  "bytes": 12233,
+  "thumb": {
+   "file": "img/p/t/kilohearts-reverb.jpg",
+   "width": 236,
+   "height": 268,
+   "bytes": 8256
+  }
+ },
  "krunch": {
   "file": "img/p/krunch.png",
   "width": 320,
