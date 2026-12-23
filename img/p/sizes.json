@@ -527,6 +527,18 @@
    "bytes": 24225
   }
  },
+ "monique": {
+  "file": "img/p/monique.jpg",
+  "width": 900,
+  "height": 747,
+  "bytes": 126688,
+  "thumb": {
+   "file": "img/p/t/monique.jpg",
+   "width": 420,
+   "height": 349,
+   "bytes": 39234
+  }
+ },
  "neural-amp-modeler": {
   "file": "img/p/neural-amp-modeler.jpg",
   "width": 600,
