@@ -551,6 +551,18 @@
    "bytes": 39234
   }
  },
+ "multiply": {
+  "file": "img/p/multiply.png",
+  "width": 696,
+  "height": 444,
+  "bytes": 44680,
+  "thumb": {
+   "file": "img/p/t/multiply.jpg",
+   "width": 420,
+   "height": 268,
+   "bytes": 19991
+  }
+ },
  "neural-amp-modeler": {
   "file": "img/p/neural-amp-modeler.jpg",
   "width": 600,
