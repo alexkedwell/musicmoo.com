@@ -455,6 +455,18 @@
    "bytes": 10400
   }
  },
+ "kilohearts-distortion": {
+  "file": "img/p/kilohearts-distortion.png",
+  "width": 236,
+  "height": 405,
+  "bytes": 20630,
+  "thumb": {
+   "file": "img/p/t/kilohearts-distortion.jpg",
+   "width": 236,
+   "height": 405,
+   "bytes": 12199
+  }
+ },
  "kilohearts-reverb": {
   "file": "img/p/kilohearts-reverb.png",
   "width": 236,
