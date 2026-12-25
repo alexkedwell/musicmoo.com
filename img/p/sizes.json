@@ -467,6 +467,18 @@
    "bytes": 12199
   }
  },
+ "kilohearts-limiter": {
+  "file": "img/p/kilohearts-limiter.png",
+  "width": 236,
+  "height": 268,
+  "bytes": 12323,
+  "thumb": {
+   "file": "img/p/t/kilohearts-limiter.jpg",
+   "width": 236,
+   "height": 268,
+   "bytes": 7983
+  }
+ },
  "kilohearts-reverb": {
   "file": "img/p/kilohearts-reverb.png",
   "width": 236,
