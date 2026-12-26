@@ -167,6 +167,18 @@
    "bytes": 18122
   }
  },
+ "chowkick": {
+  "file": "img/p/chowkick.jpg",
+  "width": 850,
+  "height": 604,
+  "bytes": 72455,
+  "thumb": {
+   "file": "img/p/t/chowkick.jpg",
+   "width": 420,
+   "height": 298,
+   "bytes": 26929
+  }
+ },
  "chowmatrix": {
   "file": "img/p/chowmatrix.png",
   "width": 800,
