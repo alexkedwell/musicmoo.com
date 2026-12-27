@@ -491,6 +491,18 @@
    "bytes": 7983
   }
  },
+ "kilohearts-phaser": {
+  "file": "img/p/kilohearts-phaser.png",
+  "width": 236,
+  "height": 268,
+  "bytes": 13241,
+  "thumb": {
+   "file": "img/p/t/kilohearts-phaser.jpg",
+   "width": 236,
+   "height": 268,
+   "bytes": 8436
+  }
+ },
  "kilohearts-reverb": {
   "file": "img/p/kilohearts-reverb.png",
   "width": 236,
