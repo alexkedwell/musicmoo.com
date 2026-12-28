@@ -1007,6 +1007,18 @@
    "bytes": 32751
   }
  },
+ "triple-cheese": {
+  "file": "img/p/triple-cheese.jpg",
+  "width": 900,
+  "height": 554,
+  "bytes": 96874,
+  "thumb": {
+   "file": "img/p/t/triple-cheese.jpg",
+   "width": 420,
+   "height": 259,
+   "bytes": 27731
+  }
+ },
  "tube-amp": {
   "file": "img/p/tube-amp.jpg",
   "width": 626,
