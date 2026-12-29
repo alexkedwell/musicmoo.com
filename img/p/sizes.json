@@ -479,6 +479,18 @@
    "bytes": 12199
   }
  },
+ "kilohearts-flanger": {
+  "file": "img/p/kilohearts-flanger.png",
+  "width": 236,
+  "height": 451,
+  "bytes": 25008,
+  "thumb": {
+   "file": "img/p/t/kilohearts-flanger.jpg",
+   "width": 236,
+   "height": 451,
+   "bytes": 13814
+  }
+ },
  "kilohearts-limiter": {
   "file": "img/p/kilohearts-limiter.png",
   "width": 236,
