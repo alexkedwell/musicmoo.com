@@ -527,6 +527,18 @@
    "bytes": 8256
   }
  },
+ "kilohearts-trance-gate": {
+  "file": "img/p/kilohearts-trance-gate.png",
+  "width": 236,
+  "height": 517,
+  "bytes": 29869,
+  "thumb": {
+   "file": "img/p/t/kilohearts-trance-gate.jpg",
+   "width": 236,
+   "height": 517,
+   "bytes": 17788
+  }
+ },
  "krunch": {
   "file": "img/p/krunch.png",
   "width": 320,
