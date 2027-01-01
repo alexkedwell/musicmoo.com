@@ -107,6 +107,18 @@
    "bytes": 21804
   }
  },
+ "boogex": {
+  "file": "img/p/boogex.jpg",
+  "width": 484,
+  "height": 650,
+  "bytes": 70765,
+  "thumb": {
+   "file": "img/p/t/boogex.jpg",
+   "width": 420,
+   "height": 564,
+   "bytes": 52375
+  }
+ },
  "byod": {
   "file": "img/p/byod.png",
   "width": 900,
